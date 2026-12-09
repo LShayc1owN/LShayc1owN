@@ -5,11 +5,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LShayc1owN/LShayc1owN/output/github-contribution-grid-snake-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LShayc1owN/LShayc1owN/output/github-contribution-grid-snake.svg" />
-        <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/LShayc1owN/LShayc1owN/output/github-contribution-grid-snake.svg" width="540" />
-      </picture>
+      <a href="https://tokens.ci/u/LShayc1owN"><img src="https://tokens.ci/api/embed/LShayc1owN/svg?view=3d" alt="Tokens Stats" width="540" /></a>
     </td>
   </tr>
   <tr>
